@@ -1,31 +1,52 @@
 {
- "generated_at": "2026-11-30T19:04:03.555104+00:00",
+ "generated_at": "2026-12-02T02:15:16.765996+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11615 adverts); unavailable: Farfetch: HTTPError, Spotify: TimeoutError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (4/4 sites, 126 adverts)",
-  "Workable job search": "ok (587 adverts)",
-  "Reed (RSS feed)": "ok (1245 in feed, 52 adverts read)",
-  "NHS Jobs": "ok (519 adverts)",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (109/111 boards, 11707 adverts); unavailable: Farfetch: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 46 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
+  "Workable job search": "ok (581 adverts)",
+  "Reed (RSS feed)": "ok (1324 in feed, 65 adverts read)",
+  "NHS Jobs": "ok (515 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 15,
-  "Workable": 5
+  "Reed": 17,
+  "Workable": 4
  },
- "raw_count": 12899,
+ "raw_count": 12914,
  "excluded": {
-  "excluded title": 9705,
-  "older than 14 days": 49,
-  "not a target title": 2962,
+  "excluded title": 9688,
+  "older than 14 days": 59,
+  "not a target title": 2986,
   "outside London area": 80,
-  "not full-time permanent": 30,
-  "contract / fixed-term": 44
+  "not full-time permanent": 28,
+  "contract / fixed-term": 46
  },
- "count": 20,
+ "count": 21,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "CRM Executive",
+   "company": "Reed.co.uk",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/crm-executive/57627959",
+   "posted": "2026-12-01T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B5"
+   ],
+   "role": "CRM / Database Officer",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "reed-co-crm-executive"
+  },
   {
    "source": "Reed",
    "title": "Junior Business Analyst",
@@ -43,7 +64,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 2,
    "salary": "£40,000 – £45,000",
    "id": "proactive-appointments-junior-business-analyst"
   },
@@ -64,7 +85,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 2,
    "salary": "£60,000 – £70,000",
    "id": "oscar-technology-technical-business-analyst-claude-code"
   },
@@ -85,7 +106,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 5,
    "salary": "£80,000 – £100,000",
    "id": "marks-sattin-business-systems-analyst-commodities"
   },
@@ -106,30 +127,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 5,
    "salary": "",
    "id": "capgemini-business-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst | Entry into Private Equity",
-   "company": "Meraki Talent Limited",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst--entry-into-private-equity/57619445",
-   "posted": "2026-11-27T00:00:00+00:00",
-   "salary_min": 40000,
-   "salary_max": 45000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 3,
-   "salary": "£40,000 – £45,000",
-   "id": "meraki-talent-business-analyst-entry-into-private-equity"
   },
   {
    "source": "Reed",
@@ -148,7 +148,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 3,
+   "age_days": 5,
    "salary": "£50,000 – £60,000",
    "id": "harnham-data-analytics-digital-analytics-implementation-specialist-adobe"
   },
@@ -169,7 +169,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 3,
+   "age_days": 5,
    "also_on": [],
    "salary": "",
    "id": "neom-wellbeing-crm-executive"
@@ -191,7 +191,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 4,
+   "age_days": 6,
    "also_on": [],
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
@@ -213,7 +213,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 5,
+   "age_days": 7,
    "salary": "£28,000 – £35,000",
    "id": "itol-recruit-trainee-junior-project-manager"
   },
@@ -234,7 +234,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 5,
+   "age_days": 7,
    "salary": "£50,000 – £60,000",
    "id": "constant-technical-business-analyst"
   },
@@ -255,7 +255,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 5,
+   "age_days": 7,
    "salary": "£35,000 – £40,000",
    "id": "kevin-theobald-agency-test-analyst"
   },
@@ -276,7 +276,7 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 6,
+   "age_days": 8,
    "salary": "£70,000 – £85,000",
    "id": "mason-frank-salesforce-revenue-cloud-consultant"
   },
@@ -297,7 +297,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 8,
    "salary": "",
    "id": "sword-project-administrator-engineering"
   },
@@ -319,7 +319,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 9,
    "salary": "",
    "id": "arc-it-crm-support-business-analyst"
   },
@@ -340,7 +340,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 9,
    "also_on": [],
    "salary": "£50,000 – £70,000",
    "id": "tenth-revolution-business-analyst"
@@ -362,7 +362,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 12,
    "also_on": [],
    "salary": "",
    "id": "lmax-test-analyst"
@@ -384,7 +384,7 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 11,
+   "age_days": 13,
    "salary": "£65,000 – £75,000",
    "id": "mason-frank-functional-salesforce-consultant-sfmc-marketing-cloud-next"
   },
@@ -405,53 +405,73 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 11,
+   "age_days": 13,
    "also_on": [],
    "salary": "",
    "id": "indra-ireland-bmc-helix-itsm-implementation-consultant"
   },
   {
-   "source": "Workable",
-   "title": "PMO Analyst",
-   "company": "UBDS Group",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.workable.com/view/upUVDcuizWdAmeBA3Jww87/hybrid-pmo-analyst-in-london-at-ubds-group",
-   "posted": "2026-11-17T00:00:00+00:00",
+   "source": "Reed",
+   "title": "Regulatory Business Analyst",
+   "company": "Invenire Group",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/regulatory-business-analyst-invenire-group/57590166",
+   "posted": "2026-11-18T00:00:00+00:00",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "contract": null,
-   "hours": "",
+   "hours": "full-time",
    "roles": [
-    "B2"
+    "B1"
    ],
-   "role": "Project Coordinator / PMO",
+   "role": "Business Analyst",
    "where": "London",
-   "age_days": 13,
-   "also_on": [],
+   "age_days": 14,
    "salary": "",
-   "id": "ubds-pmo-analyst"
+   "id": "invenire-regulatory-business-analyst"
   },
   {
    "source": "Reed",
-   "title": "Test Analyst",
-   "company": "Ashdown Group",
+   "title": "Business Analyst - Market Risk / FRTB IMA",
+   "company": "CRISIL",
    "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/test-analyst/57571200",
-   "posted": "2026-11-16T00:00:00+00:00",
-   "salary_min": 50000,
-   "salary_max": 60000,
+   "url": "https://www.reed.co.uk/jobs/business-analyst-market-risk-frtb-ima-crisil/57590177",
+   "posted": "2026-11-18T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
    "salary_text": "",
    "contract": null,
    "hours": "full-time",
    "roles": [
-    "B3"
+    "B1"
    ],
-   "role": "UAT / Test Analyst",
+   "role": "Business Analyst",
    "where": "London",
    "age_days": 14,
-   "salary": "£50,000 – £60,000",
-   "id": "ashdown-test-analyst"
+   "salary": "",
+   "id": "crisil-business-analyst-market-risk-frtb-ima"
+  },
+  {
+   "source": "Reed",
+   "title": "Business analyst - Market data and analytics",
+   "company": "CRISIL",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/business-analyst-market-data-and-analytics-crisil/57590173",
+   "posted": "2026-11-18T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 14,
+   "salary": "",
+   "id": "crisil-business-analyst-market-data-and-analytics"
   }
  ],
  "filters": [

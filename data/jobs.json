@@ -1,31 +1,73 @@
 {
- "generated_at": "2026-12-03T07:07:36.242154+00:00",
+ "generated_at": "2026-12-04T14:45:48.050521+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (109/111 boards, 11708 adverts); unavailable: Farfetch: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 47 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
-  "Workable job search": "ok (611 adverts)",
-  "Reed (RSS feed)": "ok (1281 in feed, 69 adverts read)",
-  "NHS Jobs": "ok (517 adverts)",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (109/111 boards, 11694 adverts); unavailable: Farfetch: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (3/4 sites, 120 adverts); unavailable: Aviva: HTTPError 429",
+  "Workable job search": "ok (606 adverts)",
+  "Reed (RSS feed)": "ok (1302 in feed, 73 adverts read)",
+  "NHS Jobs": "ok (519 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 26,
-  "Workable": 6
+  "Reed": 27,
+  "Workable": 4
  },
- "raw_count": 12952,
+ "raw_count": 13012,
  "excluded": {
-  "excluded title": 9689,
-  "older than 14 days": 56,
-  "not a target title": 3005,
-  "outside London area": 82,
-  "not full-time permanent": 27,
-  "contract / fixed-term": 48
+  "excluded title": 9668,
+  "older than 14 days": 60,
+  "not a target title": 3088,
+  "outside London area": 79,
+  "not full-time permanent": 29,
+  "contract / fixed-term": 46
  },
- "count": 32,
+ "count": 31,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "Solutions Designer/ Business Analyst - Financial Sector",
+   "company": "Jump IT Recruitment Solutions Ltd",
+   "location": "London, South East England, GB (remote)",
+   "url": "https://www.reed.co.uk/jobs/solutions-designer-business-analyst-financial-sector/57649683",
+   "posted": "2026-12-04T00:00:00+00:00",
+   "salary_min": 45000,
+   "salary_max": 75000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£45,000 – £75,000",
+   "id": "jump-it-solutions-solutions-designer-business-analyst-financial-sector"
+  },
+  {
+   "source": "Reed",
+   "title": "Salesforce Project Support Officer",
+   "company": "SGN",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/salesforce-project-support-officer/57648039",
+   "posted": "2026-12-03T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "sgn-salesforce-project-support-officer"
+  },
   {
    "source": "Reed",
    "title": "Business Analyst - AI",
@@ -43,7 +85,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "£51,000 – £66,000",
    "id": "kaplan-business-analyst-ai"
   },
@@ -64,7 +106,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -86,7 +128,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -107,7 +149,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "g-mass-consulting-salesforce-test-analyst"
   },
@@ -128,7 +170,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "invenire-regulatory-business-analyst"
   },
@@ -149,7 +191,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "g-mass-consulting-equity-swaps-business-analyst"
   },
@@ -170,7 +212,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "efinancialcareers-test-analyst"
   },
@@ -191,7 +233,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "cititec-talent-commodities-technical-business-analyst"
   },
@@ -212,7 +254,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
@@ -233,7 +275,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "crisil-business-analyst-market-data-and-analytics"
   },
@@ -254,7 +296,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "",
    "id": "lgt-capital-partners-junior-business-analyst"
   },
@@ -275,7 +317,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "salary": "",
    "id": "collecting-crm-executive"
@@ -297,7 +339,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "salary": "",
    "id": "blink-employee-app-junior-implementation-consultant"
@@ -319,7 +361,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 2,
+   "age_days": 3,
    "salary": "",
    "id": "reed-co-crm-executive"
   },
@@ -340,7 +382,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "£40,000 – £45,000",
    "id": "proactive-appointments-junior-business-analyst"
   },
@@ -361,7 +403,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "£60,000 – £70,000",
    "id": "oscar-technology-technical-business-analyst-claude-code"
   },
@@ -382,7 +424,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£80,000 – £100,000",
    "id": "marks-sattin-business-systems-analyst-commodities"
   },
@@ -403,9 +445,30 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "",
    "id": "capgemini-business-analyst"
+  },
+  {
+   "source": "Reed",
+   "title": "Business Analyst | Entry into Private Equity",
+   "company": "Meraki Talent Limited",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/business-analyst--entry-into-private-equity/57619445",
+   "posted": "2026-11-27T00:00:00+00:00",
+   "salary_min": 40000,
+   "salary_max": 45000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 7,
+   "salary": "£40,000 – £45,000",
+   "id": "meraki-talent-business-analyst-entry-into-private-equity"
   },
   {
    "source": "Reed",
@@ -424,7 +487,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£50,000 – £60,000",
    "id": "harnham-data-analytics-digital-analytics-implementation-specialist-adobe"
   },
@@ -445,7 +508,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "salary": "",
    "id": "neom-wellbeing-crm-executive"
@@ -467,7 +530,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "connect-consultants-it-business-analyst"
   },
@@ -488,7 +551,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "also_on": [],
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
@@ -510,30 +573,9 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£28,000 – £35,000",
    "id": "itol-recruit-trainee-junior-project-manager"
-  },
-  {
-   "source": "Reed",
-   "title": "Technical Business Analyst",
-   "company": "Constant Recruitment Ltd",
-   "location": "London, South East England, GB (remote)",
-   "url": "https://www.reed.co.uk/jobs/technical-business-analyst/57613425",
-   "posted": "2026-11-25T00:00:00+00:00",
-   "salary_min": 50000,
-   "salary_max": 60000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 8,
-   "salary": "£50,000 – £60,000",
-   "id": "constant-technical-business-analyst"
   },
   {
    "source": "Reed",
@@ -552,7 +594,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£35,000 – £40,000",
    "id": "kevin-theobald-agency-test-analyst"
   },
@@ -573,30 +615,9 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "£70,000 – £85,000",
    "id": "mason-frank-salesforce-revenue-cloud-consultant"
-  },
-  {
-   "source": "Workable",
-   "title": "Project Administrator - Engineering",
-   "company": "Sword Group",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.workable.com/view/7ahhi7JLtQwUfF3YvwQVqB/hybrid-project-administrator---engineering-in-london-at-sword-group",
-   "posted": "2026-11-24T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B2"
-   ],
-   "role": "Project Coordinator / PMO",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "sword-project-administrator-engineering"
   },
   {
    "source": "Reed",
@@ -616,7 +637,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "",
    "id": "arc-it-crm-support-business-analyst"
   },
@@ -637,7 +658,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "salary": "£50,000 – £70,000",
    "id": "tenth-revolution-business-analyst"
@@ -659,53 +680,10 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "salary": "",
    "id": "lmax-test-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Functional Salesforce Consultant (SFMC & Marketing Cloud Next)",
-   "company": "Mason Frank",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/functional-salesforce-consultant-sfmc-marketing-cloud-next/57594028",
-   "posted": "2026-11-19T00:00:00+00:00",
-   "salary_min": 65000,
-   "salary_max": 75000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "P2"
-   ],
-   "role": "Salesforce Functional Consultant",
-   "where": "London",
-   "age_days": 14,
-   "salary": "£65,000 – £75,000",
-   "id": "mason-frank-functional-salesforce-consultant-sfmc-marketing-cloud-next"
-  },
-  {
-   "source": "Workable",
-   "title": "BMC Helix ITSM Implementation Consultant",
-   "company": "Indra Group UK & Ireland",
-   "location": "Redhill, Surrey, United Kingdom",
-   "url": "https://jobs.workable.com/view/cEdN5aQ218eTrgnee1nAP8/hybrid-bmc-helix-itsm-implementation-consultant-in-redhill-at-indra-group-uk-%26-ireland",
-   "posted": "2026-11-19T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B4"
-   ],
-   "role": "Implementation Consultant",
-   "where": "London",
-   "age_days": 14,
-   "also_on": [],
-   "salary": "",
-   "id": "indra-ireland-bmc-helix-itsm-implementation-consultant"
   }
  ],
  "filters": [

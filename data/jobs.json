@@ -1,32 +1,116 @@
 {
- "generated_at": "2026-12-08T18:14:57.488782+00:00",
+ "generated_at": "2026-12-09T20:49:36.785643+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (109/111 boards, 11559 adverts); unavailable: Farfetch: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 80 adverts); unavailable: RELX: HTTPError 429, Aviva: HTTPError 429",
-  "Workable job search": "ok (611 adverts)",
-  "Reed (RSS feed)": "ok (1266 in feed, 86 adverts read)",
-  "NHS Jobs": "ok (528 adverts)",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11372 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (3/4 sites, 120 adverts); unavailable: Aviva: HTTPError 429",
+  "Workable job search": "ok (613 adverts)",
+  "Reed (RSS feed)": "ok (1290 in feed, 103 adverts read)",
+  "NHS Jobs": "ok (521 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 29,
+  "Reed": 31,
   "Workable": 4
  },
- "raw_count": 12864,
+ "raw_count": 12729,
  "excluded": {
-  "excluded title": 9537,
-  "not a target title": 3056,
-  "older than 14 days": 63,
-  "outside London area": 81,
+  "excluded title": 9408,
+  "not a target title": 3034,
+  "older than 14 days": 67,
+  "outside London area": 84,
   "not full-time permanent": 42,
-  "contract / fixed-term": 41,
+  "contract / fixed-term": 47,
   "security clearance": 1
  },
- "count": 33,
+ "count": 35,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "Pensions Project Analyst",
+   "company": "Isio",
+   "location": "Croydon, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/pensions-project-analyst/57667699",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 0,
+   "salary": "",
+   "id": "isio-pensions-project-analyst"
+  },
+  {
+   "source": "Reed",
+   "title": "Project Coordinator",
+   "company": "The Maine Group",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/project-coordinator/57666982",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary_min": 30000,
+   "salary_max": 35000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£30,000 – £35,000",
+   "id": "maine-project-coordinator"
+  },
+  {
+   "source": "Reed",
+   "title": "Pension Project Analyst (remote)",
+   "company": "Front Row Recruitment Ltd",
+   "location": "London, South East England, GB (remote)",
+   "url": "https://www.reed.co.uk/jobs/pension-project-analyst-remote/57664998",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary_min": 35000,
+   "salary_max": 50000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£35,000 – £50,000",
+   "id": "front-row-pension-project-analyst-remote"
+  },
+  {
+   "source": "Reed",
+   "title": "Payroll Implementation Consultant",
+   "company": "Akkodis",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/payroll-implementation-consultant/57665077",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "salary_min": 75000,
+   "salary_max": 85000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B4"
+   ],
+   "role": "Implementation Consultant",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£75,000 – £85,000",
+   "id": "akkodis-payroll-implementation-consultant"
+  },
   {
    "source": "Reed",
    "title": "CRM Assistant",
@@ -44,7 +128,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "ambition-europe-crm-assistant"
   },
@@ -65,7 +149,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -87,7 +171,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -108,7 +192,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "g-mass-consulting-salesforce-test-analyst"
   },
@@ -129,7 +213,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "£50,000 – £55,000",
    "id": "red-anchor-project-coordinator-leadership-and-advisory"
   },
@@ -150,30 +234,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "invenire-regulatory-business-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Test Analyst",
-   "company": "eFinancialCareers",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/test-analyst/57663812",
-   "posted": "2026-12-08T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B3"
-   ],
-   "role": "UAT / Test Analyst",
-   "where": "London",
-   "age_days": 0,
-   "salary": "",
-   "id": "efinancialcareers-test-analyst"
   },
   {
    "source": "Reed",
@@ -192,7 +255,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "cititec-talent-commodities-technical-business-analyst"
   },
@@ -213,7 +276,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
@@ -234,7 +297,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "crisil-business-analyst-market-data-and-analytics"
   },
@@ -255,7 +318,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "",
    "id": "northern-trust-product-owner-and-fix-onboarding-specialist"
   },
@@ -276,7 +339,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "£50,000 – £60,000",
    "id": "gold-business-analyst"
   },
@@ -297,7 +360,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "£30,000 – £40,000",
    "id": "brandon-james-project-coordinator-for-architecture"
   },
@@ -318,7 +381,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "also_on": [],
    "salary": "",
    "id": "civica-implementation-consultant-revenues-and-benefits"
@@ -340,7 +403,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 2,
+   "age_days": 3,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -362,7 +425,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "",
    "id": "harnham-data-analytics-digital-implementation-analyst"
   },
@@ -383,7 +446,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "£45,000 – £55,000",
    "id": "harnham-data-analytics-analytics-implementation-specialist"
   },
@@ -404,7 +467,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 5,
+   "age_days": 6,
    "salary": "",
    "id": "sgn-salesforce-project-support-officer"
   },
@@ -425,7 +488,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£51,000 – £66,000",
    "id": "kaplan-business-analyst-ai"
   },
@@ -446,7 +509,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "salary": "",
    "id": "collecting-crm-executive"
@@ -468,7 +531,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "salary": "",
    "id": "blink-employee-app-junior-implementation-consultant"
@@ -490,30 +553,9 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "reed-co-crm-executive"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst",
-   "company": "Tenth Revolution Group",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst/57623356",
-   "posted": "2026-11-30T00:00:00+00:00",
-   "salary_min": 50000,
-   "salary_max": 70000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 8,
-   "salary": "£50,000 – £70,000",
-   "id": "tenth-revolution-business-analyst"
   },
   {
    "source": "Reed",
@@ -532,7 +574,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£40,000 – £45,000",
    "id": "proactive-appointments-junior-business-analyst"
   },
@@ -553,7 +595,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£60,000 – £70,000",
    "id": "oscar-technology-technical-business-analyst-claude-code"
   },
@@ -574,7 +616,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "salary": "£80,000 – £100,000",
    "id": "marks-sattin-business-systems-analyst-commodities"
   },
@@ -595,9 +637,30 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "salary": "",
    "id": "capgemini-business-analyst"
+  },
+  {
+   "source": "Reed",
+   "title": "Business Analyst | Entry into Private Equity",
+   "company": "Meraki Talent Limited",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/business-analyst--entry-into-private-equity/57619445",
+   "posted": "2026-11-27T00:00:00+00:00",
+   "salary_min": 40000,
+   "salary_max": 45000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 12,
+   "salary": "£40,000 – £45,000",
+   "id": "meraki-talent-business-analyst-entry-into-private-equity"
   },
   {
    "source": "Reed",
@@ -616,7 +679,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "salary": "£50,000 – £60,000",
    "id": "harnham-data-analytics-digital-analytics-implementation-specialist-adobe"
   },
@@ -637,7 +700,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "",
    "id": "connect-consultants-it-business-analyst"
   },
@@ -658,7 +721,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "also_on": [],
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
@@ -680,7 +743,8 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
+   "also_on": [],
    "salary": "£28,000 – £35,000",
    "id": "itol-recruit-trainee-junior-project-manager"
   },
@@ -701,30 +765,9 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "£35,000 – £40,000",
    "id": "kevin-theobald-agency-test-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Salesforce Revenue Cloud Consultant",
-   "company": "Mason Frank",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/salesforce-revenue-cloud-consultant/57605846",
-   "posted": "2026-11-24T00:00:00+00:00",
-   "salary_min": 70000,
-   "salary_max": 85000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "P2"
-   ],
-   "role": "Salesforce Functional Consultant",
-   "where": "London",
-   "age_days": 14,
-   "salary": "£70,000 – £85,000",
-   "id": "mason-frank-salesforce-revenue-cloud-consultant"
   }
  ],
  "filters": [

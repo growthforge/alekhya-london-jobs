@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T01:30:57.748765+00:00",
+ "generated_at": "2026-12-16T02:15:59.818137+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11306 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 70 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11344 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 71 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
   "Workable job search": "ok (590 adverts)",
-  "Reed (RSS feed)": "ok (1322 in feed, 96 adverts read)",
-  "NHS Jobs": "ok (521 adverts)",
+  "Reed (RSS feed)": "ok (1317 in feed, 82 adverts read)",
+  "NHS Jobs": "ok (516 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
@@ -15,18 +15,60 @@
   "Reed": 26,
   "Workable": 4
  },
- "raw_count": 12583,
+ "raw_count": 12603,
  "excluded": {
-  "excluded title": 9291,
-  "not a target title": 3014,
-  "older than 14 days": 80,
-  "outside London area": 83,
-  "not full-time permanent": 39,
-  "contract / fixed-term": 38,
+  "excluded title": 9317,
+  "not a target title": 3022,
+  "older than 14 days": 69,
+  "outside London area": 82,
+  "not full-time permanent": 40,
+  "contract / fixed-term": 35,
   "security clearance": 1
  },
  "count": 30,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "Business Analyst",
+   "company": "LGT Capital Partners",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/business-analyst-lgt-capital-partners/57687085",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "lgt-capital-partners-business-analyst"
+  },
+  {
+   "source": "Reed",
+   "title": "FCC - Business Analyst- London",
+   "company": "Capgemini",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/fcc-business-analyst-london/57684774",
+   "posted": "2026-12-15T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "capgemini-fcc-business-analyst-london"
+  },
   {
    "source": "Reed",
    "title": "Junior Project Manager",
@@ -44,7 +86,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "£40,000 – £45,000",
    "id": "reed-junior-project-manager"
   },
@@ -65,7 +107,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "",
    "id": "lj-project-support-officer"
   },
@@ -86,7 +128,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "",
    "id": "chm-young-lives-families-project-coordinator"
   },
@@ -108,7 +150,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 5,
+   "age_days": 6,
    "salary": "",
    "id": "verisure-business-analyst-salesforce-analytics"
   },
@@ -129,7 +171,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "",
    "id": "isio-pensions-project-analyst"
   },
@@ -150,7 +192,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£30,000 – £35,000",
    "id": "maine-project-coordinator"
   },
@@ -171,7 +213,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£35,000 – £50,000",
    "id": "front-row-pension-project-analyst-remote"
   },
@@ -192,7 +234,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£75,000 – £85,000",
    "id": "akkodis-payroll-implementation-consultant"
   },
@@ -213,7 +255,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "ambition-europe-crm-assistant"
   },
@@ -234,7 +276,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -256,7 +298,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -277,7 +319,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "g-mass-consulting-salesforce-test-analyst"
   },
@@ -298,7 +340,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "£50,000 – £55,000",
    "id": "red-anchor-project-coordinator-leadership-and-advisory"
   },
@@ -319,7 +361,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "invenire-regulatory-business-analyst"
   },
@@ -340,7 +382,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "cititec-talent-commodities-technical-business-analyst"
   },
@@ -361,7 +403,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
@@ -382,7 +424,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "crisil-business-analyst-market-data-and-analytics"
   },
@@ -403,7 +445,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "northern-trust-product-owner-and-fix-onboarding-specialist"
   },
@@ -424,7 +466,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£50,000 – £60,000",
    "id": "gold-business-analyst"
   },
@@ -445,7 +487,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£30,000 – £40,000",
    "id": "brandon-james-project-coordinator-for-architecture"
   },
@@ -466,7 +508,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "also_on": [],
    "salary": "",
    "id": "civica-implementation-consultant-revenues-and-benefits"
@@ -488,7 +530,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -510,7 +552,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "salary": "",
    "id": "harnham-data-analytics-digital-implementation-analyst"
   },
@@ -531,7 +573,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "salary": "£45,000 – £55,000",
    "id": "harnham-data-analytics-analytics-implementation-specialist"
   },
@@ -552,7 +594,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "",
    "id": "sgn-salesforce-project-support-officer"
   },
@@ -573,7 +615,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "£51,000 – £66,000",
    "id": "kaplan-business-analyst-ai"
   },
@@ -594,7 +636,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "salary": "",
    "id": "collecting-crm-executive"
@@ -616,52 +658,10 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "also_on": [],
    "salary": "",
    "id": "blink-employee-app-junior-implementation-consultant"
-  },
-  {
-   "source": "Reed",
-   "title": "CRM Executive",
-   "company": "Reed.co.uk",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/crm-executive/57627959",
-   "posted": "2026-12-01T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B5"
-   ],
-   "role": "CRM / Database Officer",
-   "where": "London",
-   "age_days": 14,
-   "salary": "",
-   "id": "reed-co-crm-executive"
-  },
-  {
-   "source": "Reed",
-   "title": "Trainee Junior Project Manager",
-   "company": "ITOL Recruit",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/trainee-junior-project-manager/57627473",
-   "posted": "2026-12-01T00:00:00+00:00",
-   "salary_min": 30000,
-   "salary_max": 38000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B2"
-   ],
-   "role": "Project Coordinator / PMO",
-   "where": "London",
-   "age_days": 14,
-   "salary": "£30,000 – £38,000",
-   "id": "itol-recruit-trainee-junior-project-manager"
   }
  ],
  "filters": [

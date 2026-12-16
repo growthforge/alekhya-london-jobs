@@ -1,32 +1,53 @@
 {
- "generated_at": "2026-12-16T02:15:59.818137+00:00",
+ "generated_at": "2026-12-16T17:08:57.495353+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11344 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 71 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
-  "Workable job search": "ok (590 adverts)",
-  "Reed (RSS feed)": "ok (1317 in feed, 82 adverts read)",
-  "NHS Jobs": "ok (516 adverts)",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11312 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 72 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
+  "Workable job search": "ok (579 adverts)",
+  "Reed (RSS feed)": "ok (1292 in feed, 81 adverts read)",
+  "NHS Jobs": "ok (517 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 26,
+  "Reed": 25,
   "Workable": 4
  },
- "raw_count": 12603,
+ "raw_count": 12561,
  "excluded": {
-  "excluded title": 9317,
-  "not a target title": 3022,
-  "older than 14 days": 69,
-  "outside London area": 82,
+  "excluded title": 9275,
+  "not a target title": 3026,
+  "older than 14 days": 67,
+  "outside London area": 81,
   "not full-time permanent": 40,
   "contract / fixed-term": 35,
   "security clearance": 1
  },
- "count": 30,
+ "count": 29,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "Project Coordinator Administrator",
+   "company": "BCT Resourcing",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/project-coordinator-administrator/57690691",
+   "posted": "2026-12-16T00:00:00+00:00",
+   "salary_min": 30000,
+   "salary_max": 35000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£30,000 – £35,000",
+   "id": "bct-resourcing-project-coordinator-administrator"
+  },
   {
    "source": "Reed",
    "title": "Business Analyst",
@@ -367,27 +388,6 @@
   },
   {
    "source": "Reed",
-   "title": "Commodities Technical Business Analyst",
-   "company": "Cititec Talent Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/commodities-technical-business-analyst-cititec-talent-ltd/57662710",
-   "posted": "2026-12-08T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 8,
-   "salary": "",
-   "id": "cititec-talent-commodities-technical-business-analyst"
-  },
-  {
-   "source": "Reed",
    "title": "Business Analyst - Market Risk / FRTB IMA",
    "company": "CRISIL",
    "location": "London, South East England, GB",
@@ -597,27 +597,6 @@
    "age_days": 13,
    "salary": "",
    "id": "sgn-salesforce-project-support-officer"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst - AI",
-   "company": "Kaplan",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst-ai/57641511",
-   "posted": "2026-12-02T00:00:00+00:00",
-   "salary_min": 51000,
-   "salary_max": 66000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 14,
-   "salary": "£51,000 – £66,000",
-   "id": "kaplan-business-analyst-ai"
   },
   {
    "source": "Workable",

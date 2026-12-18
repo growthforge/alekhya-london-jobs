@@ -1,32 +1,73 @@
 {
- "generated_at": "2026-12-17T12:56:36.470944+00:00",
+ "generated_at": "2026-12-18T12:37:46.526417+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11267 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (1/4 sites, 60 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429, Aviva: HTTPError 429",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11254 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (1/4 sites, 40 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429, Aviva: HTTPError 429",
   "Workable job search": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Reed (RSS feed)": "ok (1293 in feed, 83 adverts read)",
-  "NHS Jobs": "ok (508 adverts)",
+  "Reed (RSS feed)": "ok (1302 in feed, 92 adverts read)",
+  "NHS Jobs": "ok (504 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 25,
-  "NHS Jobs": 1
+  "Reed": 27
  },
- "raw_count": 11918,
+ "raw_count": 11890,
  "excluded": {
-  "excluded title": 8899,
-  "not a target title": 2847,
+  "excluded title": 8874,
+  "not a target title": 2838,
   "older than 14 days": 20,
-  "outside London area": 84,
-  "contract / fixed-term": 23,
+  "outside London area": 90,
+  "contract / fixed-term": 24,
   "not full-time permanent": 13,
   "security clearance": 1
  },
- "count": 26,
+ "count": 27,
  "jobs": [
+  {
+   "source": "Reed",
+   "title": "Project Co-ordinator",
+   "company": "Crown Worldwide Group",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/project-co-ordinator/57696159",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "salary_min": 30000,
+   "salary_max": 35000,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 0,
+   "salary": "£30,000 – £35,000",
+   "id": "crown-worldwide-project-co-ordinator"
+  },
+  {
+   "source": "Reed",
+   "title": "Digital Solutions Business Analyst II",
+   "company": "AECOM",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/digital-solutions-business-analyst-ii/57695960",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 0,
+   "salary": "",
+   "id": "aecom-digital-solutions-business-analyst-ii"
+  },
   {
    "source": "Reed",
    "title": "Pensions Business Analyst",
@@ -44,31 +85,30 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "£53,000 – £57,000",
    "id": "pension-protection-fund-pensions-business-analyst"
   },
   {
-   "source": "NHS Jobs",
-   "title": "Sustainability and Estates Project Support Officer",
-   "company": "Central London Community Health Trust",
-   "location": "London (NHS search, 20 miles)",
-   "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9824-26-00113",
+   "source": "Reed",
+   "title": "Regulatory Reporting Business Analyst - EMIR, MAS, MiFIR & SFTR",
+   "company": "Selby Jennings",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/regulatory-reporting-business-analyst-emir-mas-mifir-sftr-selby-jennings/57694155",
    "posted": "2026-12-17T00:00:00+00:00",
-   "salary_min": 38488.0,
-   "salary_max": 46852.0,
-   "salary_text": "£38488.00 to £46852.00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "contract": null,
-   "hours": "permanent",
+   "hours": "full-time",
    "roles": [
-    "B2"
+    "B1"
    ],
-   "role": "Project Coordinator / PMO",
+   "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
-   "also_on": [],
-   "salary": "£38,488 – £46,852",
-   "id": "central-london-community-health-trust-sustainability-and-estates-project-support"
+   "age_days": 1,
+   "salary": "",
+   "id": "selby-jennings-regulatory-reporting-business-analyst-emir-mas-mifir-sftr"
   },
   {
    "source": "Reed",
@@ -87,7 +127,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "£30,000 – £35,000",
    "id": "bct-resourcing-project-coordinator-administrator"
   },
@@ -108,7 +148,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 2,
+   "age_days": 3,
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
   },
@@ -129,9 +169,30 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£40,000 – £45,000",
    "id": "reed-junior-project-manager"
+  },
+  {
+   "source": "Reed",
+   "title": "Project Support Officer",
+   "company": "LJ Recruitment",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/project-support-officer/57678517",
+   "posted": "2026-12-11T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B2"
+   ],
+   "role": "Project Coordinator / PMO",
+   "where": "London",
+   "age_days": 7,
+   "salary": "",
+   "id": "lj-project-support-officer"
   },
   {
    "source": "Reed",
@@ -150,7 +211,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "",
    "id": "chm-young-lives-families-project-coordinator"
   },
@@ -172,7 +233,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "verisure-business-analyst-salesforce-analytics"
   },
@@ -193,7 +254,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "",
    "id": "isio-pensions-project-analyst"
   },
@@ -214,7 +275,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£30,000 – £35,000",
    "id": "maine-project-coordinator"
   },
@@ -235,7 +296,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£35,000 – £50,000",
    "id": "front-row-pension-project-analyst-remote"
   },
@@ -256,7 +317,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£75,000 – £85,000",
    "id": "akkodis-payroll-implementation-consultant"
   },
@@ -277,7 +338,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "ambition-europe-crm-assistant"
   },
@@ -298,7 +359,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -320,7 +381,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -341,7 +402,7 @@
    ],
    "role": "UAT / Test Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "g-mass-consulting-salesforce-test-analyst"
   },
@@ -362,7 +423,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "£50,000 – £55,000",
    "id": "red-anchor-project-coordinator-leadership-and-advisory"
   },
@@ -383,30 +444,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "invenire-regulatory-business-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Commodities Technical Business Analyst",
-   "company": "Cititec Talent Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/commodities-technical-business-analyst-cititec-talent-ltd/57662710",
-   "posted": "2026-12-08T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "cititec-talent-commodities-technical-business-analyst"
   },
   {
    "source": "Reed",
@@ -425,7 +465,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
@@ -446,7 +486,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "crisil-business-analyst-market-data-and-analytics"
   },
@@ -467,7 +507,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "£50,000 – £60,000",
    "id": "gold-business-analyst"
   },
@@ -488,7 +528,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "£30,000 – £40,000",
    "id": "brandon-james-project-coordinator-for-architecture"
   },
@@ -509,7 +549,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 11,
+   "age_days": 12,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -531,7 +571,7 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "",
    "id": "harnham-data-analytics-digital-implementation-analyst"
   },
@@ -552,30 +592,9 @@
    ],
    "role": "Implementation Consultant",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "£45,000 – £55,000",
    "id": "harnham-data-analytics-analytics-implementation-specialist"
-  },
-  {
-   "source": "Reed",
-   "title": "Salesforce Project Support Officer",
-   "company": "SGN",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/salesforce-project-support-officer/57648039",
-   "posted": "2026-12-03T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B2"
-   ],
-   "role": "Project Coordinator / PMO",
-   "where": "London",
-   "age_days": 14,
-   "salary": "",
-   "id": "sgn-salesforce-project-support-officer"
   }
  ],
  "filters": [

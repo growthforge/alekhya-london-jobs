@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-24T13:45:49.214878+00:00",
+ "generated_at": "2026-12-25T13:39:28.485110+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11018 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (3/4 sites, 120 adverts); unavailable: Aviva: HTTPError 429",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 11009 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 100 adverts); unavailable: RELX: HTTPError 429, Aviva: HTTPError 429",
   "Workable job search": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Reed (RSS feed)": "ok (1285 in feed, 80 adverts read)",
-  "NHS Jobs": "ok (514 adverts)",
+  "Reed (RSS feed)": "ok (1282 in feed, 80 adverts read)",
+  "NHS Jobs": "ok (515 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 18,
+  "Reed": 17,
   "Company careers": 1
  },
- "raw_count": 11732,
+ "raw_count": 11704,
  "excluded": {
-  "excluded title": 8734,
-  "not a target title": 2834,
-  "older than 14 days": 21,
+  "excluded title": 8704,
+  "not a target title": 2836,
+  "older than 14 days": 22,
   "outside London area": 89,
   "contract / fixed-term": 20,
   "not full-time permanent": 13,
   "security clearance": 1
  },
- "count": 19,
+ "count": 18,
  "jobs": [
   {
    "source": "Reed",
@@ -45,7 +45,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 0,
+   "age_days": 1,
    "salary": "£45,000 – £60,000",
    "id": "uch-logistics-business-analyst-project-coordinator"
   },
@@ -66,7 +66,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 1,
+   "age_days": 2,
    "salary": "£30,000 – £35,000",
    "id": "harnham-data-analytics-crm-executive"
   },
@@ -87,7 +87,7 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 2,
+   "age_days": 3,
    "salary": "£70,000 – £75,000",
    "id": "mason-frank-salesforce-functional-consultant"
   },
@@ -108,7 +108,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -130,7 +130,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -151,30 +151,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "",
    "id": "selby-jennings-regulatory-reporting-business-analyst-emir-mas-mifir-sftr"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst - Market Risk / FRTB IMA",
-   "company": "CRISIL",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst-market-risk-frtb-ima-crisil/57701211",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 3,
-   "salary": "",
-   "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
   {
    "source": "Reed",
@@ -193,9 +172,30 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "",
    "id": "cititec-talent-commodities-technical-business-analyst"
+  },
+  {
+   "source": "Reed",
+   "title": "Business Analyst - Market Risk / FRTB IMA",
+   "company": "CRISIL",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/business-analyst-market-risk-frtb-ima-crisil/57701211",
+   "posted": "2026-12-21T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 4,
+   "salary": "",
+   "id": "crisil-business-analyst-market-risk-frtb-ima"
   },
   {
    "source": "Reed",
@@ -214,7 +214,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 3,
+   "age_days": 4,
    "salary": "",
    "id": "smbc-credit-e-trading-business-analyst"
   },
@@ -235,7 +235,7 @@
    ],
    "role": "Sales / RevOps Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "",
    "id": "pleo-sales-operations-analyst"
   },
@@ -256,7 +256,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£30,000 – £35,000",
    "id": "crown-worldwide-project-co-ordinator"
   },
@@ -277,7 +277,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -299,7 +299,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "",
    "id": "aecom-digital-solutions-business-analyst-ii"
   },
@@ -320,7 +320,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£30,000 – £35,000",
    "id": "bct-resourcing-project-coordinator-administrator"
   },
@@ -341,7 +341,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 9,
+   "age_days": 10,
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
   },
@@ -362,7 +362,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "£40,000 – £45,000",
    "id": "reed-junior-project-manager"
   },
@@ -383,7 +383,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "",
    "id": "lj-project-support-officer"
   },
@@ -404,31 +404,9 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 13,
-   "salary": "",
-   "id": "chm-young-lives-families-project-coordinator"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst - Salesforce & Analytics",
-   "company": "Verisure",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst-salesforce-analytics/57674148",
-   "posted": "2026-12-10T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "P1",
-    "B1"
-   ],
-   "role": "Salesforce Business Analyst",
-   "where": "London",
    "age_days": 14,
    "salary": "",
-   "id": "verisure-business-analyst-salesforce-analytics"
+   "id": "chm-young-lives-families-project-coordinator"
   }
  ],
  "filters": [

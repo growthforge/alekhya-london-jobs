@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T16:29:39.851300+00:00",
+ "generated_at": "2026-12-29T14:56:56.949654+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 10977 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (4/4 sites, 133 adverts)",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 10885 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (3/4 sites, 93 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429",
   "Workable job search": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Reed (RSS feed)": "ok (1252 in feed, 75 adverts read)",
-  "NHS Jobs": "ok (514 adverts)",
+  "Reed (RSS feed)": "ok (1254 in feed, 70 adverts read)",
+  "NHS Jobs": "ok (511 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
@@ -15,13 +15,13 @@
   "Reed": 14,
   "Company careers": 1
  },
- "raw_count": 11699,
+ "raw_count": 11559,
  "excluded": {
-  "excluded title": 8702,
-  "not a target title": 2838,
+  "excluded title": 8612,
+  "not a target title": 2798,
   "older than 14 days": 22,
-  "outside London area": 89,
-  "contract / fixed-term": 19,
+  "outside London area": 82,
+  "contract / fixed-term": 16,
   "not full-time permanent": 12,
   "security clearance": 1
  },
@@ -45,7 +45,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 4,
+   "age_days": 5,
    "salary": "£45,000 – £60,000",
    "id": "uch-logistics-business-analyst-project-coordinator"
   },
@@ -66,7 +66,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 5,
+   "age_days": 6,
    "salary": "£30,000 – £35,000",
    "id": "harnham-data-analytics-crm-executive"
   },
@@ -87,7 +87,7 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£70,000 – £75,000",
    "id": "mason-frank-salesforce-functional-consultant"
   },
@@ -108,7 +108,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "pharos-resource-partners-automation-business-analyst-asset-management"
   },
@@ -130,7 +130,7 @@
    ],
    "role": "Salesforce Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "pharos-resource-partners-crm-business-analyst-asset-management"
   },
@@ -151,30 +151,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "selby-jennings-regulatory-reporting-business-analyst-emir-mas-mifir-sftr"
-  },
-  {
-   "source": "Reed",
-   "title": "Commodities Technical Business Analyst",
-   "company": "Cititec Talent Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/commodities-technical-business-analyst-cititec-talent-ltd/57700495",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 7,
-   "salary": "",
-   "id": "cititec-talent-commodities-technical-business-analyst"
   },
   {
    "source": "Reed",
@@ -193,9 +172,30 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "crisil-business-analyst-market-risk-frtb-ima"
+  },
+  {
+   "source": "Reed",
+   "title": "Commodities Technical Business Analyst",
+   "company": "Cititec Talent Ltd",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/commodities-technical-business-analyst-cititec-talent-ltd/57700495",
+   "posted": "2026-12-21T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 8,
+   "salary": "",
+   "id": "cititec-talent-commodities-technical-business-analyst"
   },
   {
    "source": "Reed",
@@ -214,7 +214,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "",
    "id": "smbc-credit-e-trading-business-analyst"
   },
@@ -235,7 +235,7 @@
    ],
    "role": "Sales / RevOps Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "",
    "id": "pleo-sales-operations-analyst"
   },
@@ -256,7 +256,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "£30,000 – £35,000",
    "id": "crown-worldwide-project-co-ordinator"
   },
@@ -277,7 +277,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -299,7 +299,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 10,
+   "age_days": 11,
    "salary": "",
    "id": "aecom-digital-solutions-business-analyst-ii"
   },
@@ -320,7 +320,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "£30,000 – £35,000",
    "id": "bct-resourcing-project-coordinator-administrator"
   },
@@ -341,7 +341,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 13,
+   "age_days": 14,
    "salary": "",
    "id": "capgemini-fcc-business-analyst-london"
   }

@@ -1,31 +1,73 @@
 {
- "generated_at": "2026-12-30T14:13:43.935774+00:00",
+ "generated_at": "2026-12-31T14:26:42.682402+00:00",
  "max_days": 14,
  "sources": {
-  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (108/111 boards, 10866 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Thoughtworks: HTTPError",
-  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (2/4 sites, 72 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429",
+  "Company careers boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters)": "ok (107/111 boards, 10681 adverts); unavailable: Farfetch: HTTPError, Lendable: HTTPError, Octopus Energy: TimeoutError, Thoughtworks: HTTPError",
+  "Company careers (Workday: Salesforce, LSEG, RELX, Aviva)": "ok (1/4 sites, 40 adverts); unavailable: LSEG (London Stock Exchange Group): HTTPError 429, RELX: HTTPError 429, Aviva: HTTPError 429",
   "Workable job search": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Reed (RSS feed)": "ok (1249 in feed, 68 adverts read)",
+  "Reed (RSS feed)": "ok (1249 in feed, 61 adverts read)",
   "NHS Jobs": "ok (514 adverts)",
   "Adzuna API": "inactive: add repo secrets ADZUNA_APP_ID and ADZUNA_APP_KEY",
   "Reed API": "inactive: add repo secret REED_API_KEY",
   "Jooble API": "inactive (optional): add repo secret JOOBLE_API_KEY"
  },
  "per_source": {
-  "Reed": 13,
-  "Company careers": 1
+  "Company careers": 2,
+  "Reed": 7
  },
- "raw_count": 11520,
+ "raw_count": 11296,
  "excluded": {
-  "excluded title": 8579,
-  "not a target title": 2793,
-  "older than 14 days": 21,
-  "outside London area": 82,
-  "contract / fixed-term": 18,
+  "excluded title": 8486,
+  "not a target title": 2670,
+  "older than 14 days": 22,
+  "outside London area": 79,
+  "contract / fixed-term": 17,
   "not full-time permanent": 12
  },
- "count": 14,
+ "count": 9,
  "jobs": [
+  {
+   "source": "Goodlord (careers)",
+   "title": "Salesforce Administrator",
+   "company": "Goodlord",
+   "location": "London / Sheffield / Remote",
+   "url": "https://jobs.ashbyhq.com/goodlord/27abda1d-6d6d-4c79-8fd7-30a1de4a0bdb",
+   "posted": "2026-12-30T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "fulltime",
+   "roles": [
+    "P3"
+   ],
+   "role": "Salesforce Administrator",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "goodlord-salesforce-administrator"
+  },
+  {
+   "source": "Reed",
+   "title": "Regulatory Reporting Business Analyst - EMIR, MAS, MiFIR & SFTR",
+   "company": "Selby Jennings",
+   "location": "London, South East England, GB",
+   "url": "https://www.reed.co.uk/jobs/regulatory-reporting-business-analyst-emir-mas-mifir-sftr-selby-jennings/57721731",
+   "posted": "2026-12-30T00:00:00+00:00",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "contract": null,
+   "hours": "full-time",
+   "roles": [
+    "B1"
+   ],
+   "role": "Business Analyst",
+   "where": "London",
+   "age_days": 1,
+   "salary": "",
+   "id": "selby-jennings-regulatory-reporting-business-analyst-emir-mas-mifir-sftr"
+  },
   {
    "source": "Reed",
    "title": "Business Analyst & Project Coordinator",
@@ -44,7 +86,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 6,
+   "age_days": 7,
    "salary": "£45,000 – £60,000",
    "id": "uch-logistics-business-analyst-project-coordinator"
   },
@@ -65,7 +107,7 @@
    ],
    "role": "CRM / Database Officer",
    "where": "London",
-   "age_days": 7,
+   "age_days": 8,
    "salary": "£30,000 – £35,000",
    "id": "harnham-data-analytics-crm-executive"
   },
@@ -86,136 +128,9 @@
    ],
    "role": "Salesforce Functional Consultant",
    "where": "London",
-   "age_days": 8,
+   "age_days": 9,
    "salary": "£70,000 – £75,000",
    "id": "mason-frank-salesforce-functional-consultant"
-  },
-  {
-   "source": "Reed",
-   "title": "Automation Business Analyst - Asset Management",
-   "company": "Pharos Resource Partners Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/automation-business-analyst-asset-management-pharos-resource-partners-ltd/57701577",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "pharos-resource-partners-automation-business-analyst-asset-management"
-  },
-  {
-   "source": "Reed",
-   "title": "CRM Business Analyst - Asset Management",
-   "company": "Pharos Resource Partners Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/crm-business-analyst-asset-management-pharos-resource-partners-ltd/57700388",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "P1",
-    "B1"
-   ],
-   "role": "Salesforce Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "pharos-resource-partners-crm-business-analyst-asset-management"
-  },
-  {
-   "source": "Reed",
-   "title": "Regulatory Reporting Business Analyst - EMIR, MAS, MiFIR & SFTR",
-   "company": "Selby Jennings",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/regulatory-reporting-business-analyst-emir-mas-mifir-sftr-selby-jennings/57701278",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "selby-jennings-regulatory-reporting-business-analyst-emir-mas-mifir-sftr"
-  },
-  {
-   "source": "Reed",
-   "title": "Commodities Technical Business Analyst",
-   "company": "Cititec Talent Ltd",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/commodities-technical-business-analyst-cititec-talent-ltd/57700495",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "cititec-talent-commodities-technical-business-analyst"
-  },
-  {
-   "source": "Reed",
-   "title": "Business Analyst - Market Risk / FRTB IMA",
-   "company": "CRISIL",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/business-analyst-market-risk-frtb-ima-crisil/57701211",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "crisil-business-analyst-market-risk-frtb-ima"
-  },
-  {
-   "source": "Reed",
-   "title": "Credit E-trading Business Analyst",
-   "company": "SMBC",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/credit-e-trading-business-analyst-smbc/57701484",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B1"
-   ],
-   "role": "Business Analyst",
-   "where": "London",
-   "age_days": 9,
-   "salary": "",
-   "id": "smbc-credit-e-trading-business-analyst"
   },
   {
    "source": "Pleo (careers)",
@@ -234,7 +149,7 @@
    ],
    "role": "Sales / RevOps Analyst",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "",
    "id": "pleo-sales-operations-analyst"
   },
@@ -255,7 +170,7 @@
    ],
    "role": "Project Coordinator / PMO",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "£30,000 – £35,000",
    "id": "crown-worldwide-project-co-ordinator"
   },
@@ -276,7 +191,7 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "also_on": [],
    "salary": "",
    "id": "capgemini-business-analyst-regulatory-reporting"
@@ -298,30 +213,9 @@
    ],
    "role": "Business Analyst",
    "where": "London",
-   "age_days": 12,
+   "age_days": 13,
    "salary": "",
    "id": "aecom-digital-solutions-business-analyst-ii"
-  },
-  {
-   "source": "Reed",
-   "title": "Project Coordinator Administrator",
-   "company": "BCT Resourcing",
-   "location": "London, South East England, GB",
-   "url": "https://www.reed.co.uk/jobs/project-coordinator-administrator/57690691",
-   "posted": "2026-12-16T00:00:00+00:00",
-   "salary_min": 30000,
-   "salary_max": 35000,
-   "salary_text": "",
-   "contract": null,
-   "hours": "full-time",
-   "roles": [
-    "B2"
-   ],
-   "role": "Project Coordinator / PMO",
-   "where": "London",
-   "age_days": 14,
-   "salary": "£30,000 – £35,000",
-   "id": "bct-resourcing-project-coordinator-administrator"
   }
  ],
  "filters": [
